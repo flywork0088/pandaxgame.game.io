@@ -7,23 +7,34 @@
   <link rel="stylesheet" href="assets/css/styles.css">
   <style>
     .nf {
-      min-height: 70vh;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
       gap: 16px;
-      padding: 0 var(--container-pad);
+      padding: 40px var(--container-pad);
+    }
+    .nf__card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-card);
+      padding: 56px 44px;
+      max-width: 460px;
+      width: 100%;
     }
     .nf__num {
-      font-size: 96px;
+      font-size: 88px;
       font-weight: 800;
       letter-spacing: -3px;
+      line-height: 1;
       background: var(--grad-warm);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
+      margin-bottom: 12px;
     }
     @supports not ((background-clip: text) or (-webkit-background-clip: text)) {
       .nf__num {
@@ -32,26 +43,32 @@
         color: var(--text-primary) !important;
       }
     }
-    .nf__msg { font-size: 20px; color: var(--text-secondary); }
+    .nf__msg { font-size: 18px; color: var(--text-secondary); margin-bottom: 28px; }
     .nf__back {
-      margin-top: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       background: var(--text-primary);
-      color: var(--bg);
+      color: #fff9f0;
       padding: 14px 28px;
-      border-radius: 99px;
-      font-weight: 600;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    .nf__back:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 4px;
+    .nf__back:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px -10px rgba(28, 21, 16, 0.4);
     }
   </style>
 </head>
 <body>
-  <div class="nf">
-    <div class="nf__num">404</div>
-    <div class="nf__msg">No game here. Maybe try the home page?</div>
-    <a class="nf__back" href="/JvgcGameStudio/">Back to home</a>
-  </div>
+  <main class="nf">
+    <div class="nf__card">
+      <div class="nf__num">404</div>
+      <p class="nf__msg">No game here. Maybe try the home page?</p>
+      <a class="nf__back" href="./">Back to home</a>
+    </div>
+  </main>
 </body>
 </html>

@@ -16,6 +16,7 @@ window.GAMES = [
     category: { en: 'Triple Match', zh: '三元素消除' },
     icon: 'assets/games/tile-garden-match.png',
     iconGradient: 'linear-gradient(135deg, #f8e1a8, #e3a857)',
+    accent: '#e59a2b',
     appStoreUrl: 'https://apps.apple.com/us/app/tile-garden-match/id6765991907'
   },
   {
@@ -28,6 +29,7 @@ window.GAMES = [
     category: { en: 'Board · Classic', zh: '棋盘 · 经典' },
     icon: 'assets/games/ludo.png',
     iconGradient: 'linear-gradient(135deg, #b8e0c2, #4ea871)',
+    accent: '#3b82f6',
     appStoreUrl: 'https://apps.apple.com/us/app/%E7%BB%8F%E5%85%B8%E9%A3%9E%E8%A1%8C%E6%A3%8B-ludo/id6745114688'
   },
   {
@@ -40,6 +42,7 @@ window.GAMES = [
     category: { en: 'Strategy · Classic', zh: '策略 · 经典' },
     icon: 'assets/games/connect-4.png',
     iconGradient: 'linear-gradient(135deg, #c8d6f0, #5874c2)',
+    accent: '#2563eb',
     appStoreUrl: 'https://apps.apple.com/us/app/%E9%87%8D%E5%8A%9B%E5%9B%9B%E5%AD%90%E6%A3%8B-%E7%BB%8F%E5%85%B8%E7%89%88/id6744975223'
   },
   {
@@ -52,6 +55,7 @@ window.GAMES = [
     category: { en: 'Casual · Puzzle', zh: '休闲 · 解谜' },
     icon: 'assets/games/one-fill.png',
     iconGradient: 'linear-gradient(135deg, #f4c4c4, #d76a6a)',
+    accent: '#f43f5e',
     appStoreUrl: 'https://apps.apple.com/us/app/one-fill/id6744869927'
   },
   {
@@ -64,6 +68,7 @@ window.GAMES = [
     category: { en: '3D Match', zh: '3D 消除' },
     icon: 'assets/games/triple-match-joy.png',
     iconGradient: 'linear-gradient(135deg, #d4a8f8, #8b5fbf)',
+    accent: '#9333ea',
     appStoreUrl: 'https://apps.apple.com/us/app/triple-match-joy/id6504737828'
   },
   {
@@ -76,6 +81,7 @@ window.GAMES = [
     category: { en: 'Sports · Casual', zh: '运动 · 休闲' },
     icon: 'assets/games/archery-pro.png',
     iconGradient: 'linear-gradient(135deg, #a8d4f8, #4e88c8)',
+    accent: '#0ea5e9',
     appStoreUrl: 'https://apps.apple.com/us/app/archery-pro-bow-arrow/id1450578727'
   },
   {
@@ -88,6 +94,7 @@ window.GAMES = [
     category: { en: 'Arcade', zh: '街机' },
     icon: 'assets/games/finger-dunk.png',
     iconGradient: 'linear-gradient(135deg, #f8d4a8, #d68a3a)',
+    accent: '#f97316',
     appStoreUrl: 'https://apps.apple.com/us/app/finger-dunk/id1449794229'
   }
 ];

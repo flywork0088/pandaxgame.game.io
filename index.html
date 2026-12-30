@@ -10,102 +10,261 @@
 <body>
 <a class="skip-link" href="#top">Skip to content</a>
 
-<nav class="nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.ariaMain">
-  <div class="container nav__inner">
-    <a class="nav__logo" href="#top" aria-label="JVGC Studio home" data-i18n-attr="aria-label:nav.ariaLogo">
-      <span class="nav__logo-mark">JVGC</span>
-      <span class="nav__logo-sub" data-i18n="nav.logoSub">STUDIO · Joy · Victory · Game · Creation</span>
-    </a>
-    <div class="nav__right">
-      <ul class="nav__links" role="list">
-        <li><a href="#games" data-i18n="nav.games">Games</a></li>
-        <li><a href="#about" data-i18n="nav.about">About</a></li>
-        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-      </ul>
-      <div class="nav__lang" role="group" aria-label="Language" data-i18n-attr="aria-label:nav.ariaLang">
-        <button class="nav__lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-        <span aria-hidden="true">·</span>
-        <button class="nav__lang-btn" data-lang="zh" aria-pressed="false">中</button>
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.ariaMain">
+    <div class="container nav__inner">
+      <a class="nav__logo" href="#top" aria-label="JVGC Studio home" data-i18n-attr="aria-label:nav.ariaLogo">
+        <span class="brand-tiles" aria-hidden="true">
+          <span class="brand-tiles__item brand-tiles__item--j"></span>
+          <span class="brand-tiles__item brand-tiles__item--v"></span>
+          <span class="brand-tiles__item brand-tiles__item--g"></span>
+          <span class="brand-tiles__item brand-tiles__item--c"></span>
+        </span>
+        <span class="nav__logo-text">
+          <span class="nav__logo-mark">JVGC</span>
+          <span class="nav__logo-sub" data-i18n="nav.logoSub">STUDIO</span>
+        </span>
+      </a>
+
+      <div class="nav__right">
+        <ul class="nav__links" role="list">
+          <li><a href="#games" data-i18n="nav.games">Games</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="nav__lang" role="group" aria-label="Language" data-i18n-attr="aria-label:nav.ariaLang">
+          <button class="nav__lang-btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="nav__lang-btn" type="button" data-lang="zh" aria-pressed="false">中</button>
+        </div>
       </div>
     </div>
-  </div>
-</nav>
+  </nav>
+</header>
 
-<section class="hero" id="top">
-  <div class="container">
-    <div class="hero__eyebrow" data-i18n="hero.eyebrow">Joy · Victory · Game · Creation</div>
-    <h1 class="hero__title" data-i18n="hero.title">Create<br>Joyful Victories.</h1>
-    <p class="hero__sub" data-i18n="hero.sub">JVGC Studio is a small team based in Beijing, crafting sunny, easy-to-pick-up casual games for everyone — so anyone can land that small, satisfying win, anytime.</p>
-    <div class="hero__stats">
-      <div class="hero__stat">
-        <div class="hero__stat-num" id="hero-titles-count">7</div>
-        <div class="hero__stat-lbl" data-i18n="hero.stat1Label">Titles</div>
+<main>
+  <section class="hero" id="top">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.eyebrow">Independent Studio · Beijing</span>
+        </div>
+
+        <h1 class="hero__title" data-i18n="hero.title">Create<br><span class="hero__title-accent">Joyful Victories.</span></h1>
+        <p class="hero__sub" data-i18n="hero.sub">JVGC Studio is a small team based in Beijing, crafting sunny, easy-to-pick-up casual games for everyone — so anyone can land that small, satisfying win, anytime.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#games">
+            <span data-i18n="hero.ctaPrimary">Explore Our Games</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 3v10m0 0l4-4m-4 4L4 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn--secondary" href="#contact" data-i18n="hero.ctaSecondary">Get in Touch</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="hero__stat-num" id="hero-titles-count">7</div>
+            <div class="hero__stat-lbl" data-i18n="hero.stat1Label">Titles</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-num" data-i18n="hero.stat2Num">iOS</div>
+            <div class="hero__stat-lbl" data-i18n="hero.stat2Label">App Store</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-num" data-i18n="hero.stat3Num">Beijing</div>
+            <div class="hero__stat-lbl" data-i18n="hero.stat3Label">Studio</div>
+          </div>
+        </div>
       </div>
-      <div class="hero__stat">
-        <div class="hero__stat-num" data-i18n="hero.stat2Num">iOS</div>
-        <div class="hero__stat-lbl" data-i18n="hero.stat2Label">App Store</div>
-      </div>
-      <div class="hero__stat">
-        <div class="hero__stat-num" data-i18n="hero.stat3Num">Beijing</div>
-        <div class="hero__stat-lbl" data-i18n="hero.stat3Label">Studio</div>
+
+      <div class="hero__stage" aria-label="Featured game icons">
+        <div class="hero__stage-glow" aria-hidden="true"></div>
+        <div class="hero__mosaic" id="hero-mosaic">
+          <!-- Static fallback tiles; app.js upgrades with live interactive buttons -->
+          <div class="hero-tile hero-tile--1" style="background-image: url('assets/games/ludo.png'), linear-gradient(135deg, #b8e0c2, #4ea871);"></div>
+          <div class="hero-tile hero-tile--2" style="background-image: url('assets/games/connect-4.png'), linear-gradient(135deg, #c8d6f0, #5874c2);"></div>
+          <div class="hero-tile hero-tile--3" style="background-image: url('assets/games/triple-match-joy.png'), linear-gradient(135deg, #d4a8f8, #8b5fbf);"></div>
+          <div class="hero-tile hero-tile--main" style="background-image: url('assets/games/tile-garden-match.png'), linear-gradient(135deg, #f8e1a8, #e3a857);"></div>
+          <div class="hero-tile hero-tile--4" style="background-image: url('assets/games/one-fill.png'), linear-gradient(135deg, #f4c4c4, #d76a6a);"></div>
+          <div class="hero-tile hero-tile--5" style="background-image: url('assets/games/archery-pro.png'), linear-gradient(135deg, #a8d4f8, #4e88c8);"></div>
+          <div class="hero-tile hero-tile--6" style="background-image: url('assets/games/finger-dunk.png'), linear-gradient(135deg, #f8d4a8, #d68a3a);"></div>
+        </div>
+        <div class="hero__stage-pill">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 1.5l1.85 3.75 4.15.6-3 2.92.71 4.13L8 10.95 4.29 12.9 5 8.77 2 5.85l4.15-.6L8 1.5z" fill="currentColor"/>
+          </svg>
+          <span data-i18n="hero.showcaseBadge">7 Titles Live on iOS</span>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="games" id="games" aria-labelledby="games-title">
-  <div class="container">
-    <div class="eyebrow" data-i18n="games.eyebrow">Our Games</div>
-    <h2 class="section-title games__title" id="games-title" data-i18n="games.title">Seven titles. All on the App Store.</h2>
+  <section class="games" id="games" aria-labelledby="games-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow" data-i18n="games.eyebrow">Our Games</div>
+        <h2 class="section-title games__title" id="games-title" data-i18n="games.title">Seven titles. All on the App Store.</h2>
+        <p class="section-subtitle" data-i18n="games.subtitle">Click any game card below to inspect it up close or jump straight to the App Store.</p>
+      </div>
 
-    <div class="featured" id="featured">
-      <!-- Static fallback (Tile Garden Match). app.js re-renders this on load and on lang/thumb changes. -->
-      <div class="featured__icon" id="featured-icon" style="background-image: linear-gradient(135deg, #f8e1a8, #e3a857);" role="img" aria-label="Tile Garden Match"></div>
-      <div class="featured__info">
-        <span class="featured__pill">1 / 7 · Triple Match</span>
-        <h3 class="featured__name">Tile Garden Match</h3>
-        <p class="featured__tagline">A relaxing triple-tile puzzle. Match the same goods, clear the board, breathe easier.</p>
-        <span class="featured__cta is-disabled" aria-disabled="true">Coming soon</span>
+      <div class="featured-card" id="featured-card" style="--game-accent: #e59a2b;">
+        <div class="featured" id="featured">
+          <!-- Static fallback (Tile Garden Match). app.js re-renders this on load and on lang/thumb changes. -->
+          <div class="featured__media">
+            <div class="featured__icon" id="featured-icon" style="background-image: url('assets/games/tile-garden-match.png'), linear-gradient(135deg, #f8e1a8, #e3a857);" role="img" aria-label="Tile Garden Match"></div>
+          </div>
+          <div class="featured__info">
+            <div class="featured__meta">
+              <span class="featured__pill">01 / 07 · Triple Match</span>
+              <span class="featured__platform" data-i18n="games.platform">iOS · App Store</span>
+            </div>
+            <h3 class="featured__name">Tile Garden Match</h3>
+            <p class="featured__tagline">A relaxing triple-tile puzzle. Match the same goods, clear the board, breathe easier.</p>
+            <div class="featured__actions">
+              <a class="featured__cta" href="https://apps.apple.com/us/app/tile-garden-match/id6765991907" target="_blank" rel="noopener">View on App Store ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="thumbs" id="thumbs" role="tablist" aria-label="Games list" data-i18n-attr="aria-label:games.ariaList">
+        <!-- Static fallback; app.js renders full 7-game card shelf with icons, titles, and categories -->
+        <button class="thumb is-active" type="button" role="tab" aria-selected="true" aria-label="Tile Garden Match" data-index="0">
+          <span class="thumb__icon" style="background-image: url('assets/games/tile-garden-match.png'), linear-gradient(135deg, #f8e1a8, #e3a857);"></span>
+          <span class="thumb__body">
+            <span class="thumb__name">Tile Garden Match</span>
+            <span class="thumb__cat">Triple Match</span>
+          </span>
+        </button>
       </div>
     </div>
+  </section>
 
-    <div class="thumbs" id="thumbs" role="tablist" aria-label="Games list" data-i18n-attr="aria-label:games.ariaList">
-      <!-- Static fallback. app.js re-renders these on load with click handlers. -->
-      <button class="thumb is-active" role="tab" aria-selected="true" aria-label="Tile Garden Match" data-index="0" style="background-image: linear-gradient(135deg, #f8e1a8, #e3a857);"></button>
-      <button class="thumb" role="tab" aria-selected="false" aria-label="LUDO" data-index="1" style="background-image: linear-gradient(135deg, #b8e0c2, #4ea871);"></button>
-      <button class="thumb" role="tab" aria-selected="false" aria-label="Connect 4" data-index="2" style="background-image: linear-gradient(135deg, #c8d6f0, #5874c2);"></button>
-      <button class="thumb" role="tab" aria-selected="false" aria-label="One Fill" data-index="3" style="background-image: linear-gradient(135deg, #f4c4c4, #d76a6a);"></button>
-      <button class="thumb" role="tab" aria-selected="false" aria-label="Triple Match Joy" data-index="4" style="background-image: linear-gradient(135deg, #d4a8f8, #8b5fbf);"></button>
-      <button class="thumb" role="tab" aria-selected="false" aria-label="Archery Pro" data-index="5" style="background-image: linear-gradient(135deg, #a8d4f8, #4e88c8);"></button>
-      <button class="thumb" role="tab" aria-selected="false" aria-label="Finger Dunk" data-index="6" style="background-image: linear-gradient(135deg, #f8d4a8, #d68a3a);"></button>
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="container about__grid">
+      <div class="about__text">
+        <div class="eyebrow" data-i18n="about.eyebrow">About JVGC</div>
+        <h2 class="section-title about__title" id="about-title" data-i18n="about.title">Easy to play.<br>Built to delight.</h2>
+        <p class="about__p" data-i18n="about.p1">We're a small independent studio in Beijing focused on casual games — board, puzzle, arcade. Sunny, friendly, instantly rewarding for every age.</p>
+        <p class="about__p" data-i18n="about.p2">Every title we ship aims for one thing: that small, joyful "I won!" moment — again and again.</p>
+        <p class="about__p about__p--muted" data-i18n="about.p3">Four letters guide everything we build, from the first prototype to the final polish.</p>
+      </div>
+
+      <div class="pillars" aria-label="JVGC Studio Philosophy">
+        <article class="pillar pillar--joy">
+          <div class="pillar__top">
+            <span class="pillar__letter">J</span>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </div>
+          <h3 class="pillar__title" data-i18n="about.jTitle">Joy</h3>
+          <p class="pillar__desc" data-i18n="about.jDesc">Warm colors, snappy feedback, and cheerful worlds you want to return to.</p>
+        </article>
+
+        <article class="pillar pillar--victory">
+          <div class="pillar__top">
+            <span class="pillar__letter">V</span>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M8 4h8v5a4 4 0 01-8 0V4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M8 6H5.5a1.5 1.5 0 00-1.5 1.5v1A3.5 3.5 0 007.5 12H8M16 6h2.5A1.5 1.5 0 0120 7.5v1a3.5 3.5 0 01-3.5 3.5H16M12 13v4M8.5 20h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </div>
+          <h3 class="pillar__title" data-i18n="about.vTitle">Victory</h3>
+          <p class="pillar__desc" data-i18n="about.vDesc">Fair, crisp challenges that celebrate every clever move and small win.</p>
+        </article>
+
+        <article class="pillar pillar--game">
+          <div class="pillar__top">
+            <span class="pillar__letter">G</span>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="6" width="18" height="12" rx="5" stroke="currentColor" stroke-width="2"/>
+                <path d="M8.5 10v4M6.5 12h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="15.5" cy="10.5" r="1" fill="currentColor"/>
+                <circle cx="17.5" cy="13" r="1" fill="currentColor"/>
+              </svg>
+            </span>
+          </div>
+          <h3 class="pillar__title" data-i18n="about.gTitle">Game</h3>
+          <p class="pillar__desc" data-i18n="about.gDesc">Pure pick-up-and-play mechanics across board, puzzle, and arcade.</p>
+        </article>
+
+        <article class="pillar pillar--creation">
+          <div class="pillar__top">
+            <span class="pillar__letter">C</span>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </div>
+          <h3 class="pillar__title" data-i18n="about.cTitle">Creation</h3>
+          <p class="pillar__desc" data-i18n="about.cDesc">Independent craft from Beijing, tuned detail by detail with care.</p>
+        </article>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="about" id="about" aria-labelledby="about-title">
-  <div class="container about__grid">
-    <div class="about__text">
-      <div class="eyebrow" data-i18n="about.eyebrow">About</div>
-      <h2 class="section-title about__title" id="about-title" data-i18n="about.title">Easy to play.<br>Built to delight.</h2>
-      <p class="about__p" data-i18n="about.p1">We're a small independent studio in Beijing focused on casual games — board, puzzle, arcade. Sunny, friendly, instantly rewarding for every age.</p>
-      <p class="about__p" data-i18n="about.p2">Every title we ship aims for one thing: that small, joyful "I won!" moment — again and again.</p>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact__card">
+        <div class="contact__glow" aria-hidden="true"></div>
+        <div class="contact__inner">
+          <div class="eyebrow eyebrow--light" data-i18n="contact.eyebrow">Get in Touch</div>
+          <h2 class="section-title contact__title" id="contact-title" data-i18n="contact.title">Have an idea, an offer,<br>or just want to <em>say hi</em>?</h2>
+
+          <div class="contact__actions">
+            <a class="contact__email" href="mailto:jvgcgame@163.com">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>jvgcgame@163.com</span>
+            </a>
+
+            <button class="contact__copy" id="copy-email-btn" type="button" data-email="jvgcgame@163.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <span id="copy-email-label" data-i18n="contact.copy">Copy email</span>
+            </button>
+          </div>
+
+          <div class="contact__note" data-i18n="contact.note">Open to publishing, marketing, and collaboration inquiries.</div>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="contact" id="contact" aria-labelledby="contact-title">
-  <div class="container">
-    <div class="eyebrow" data-i18n="contact.eyebrow">Get in Touch</div>
-    <h2 class="section-title contact__title" id="contact-title" data-i18n="contact.title">Have an idea, an offer,<br>or just want to <em>say hi</em>?</h2>
-    <a class="contact__email" href="mailto:jvgcgame@163.com">jvgcgame@163.com</a>
-    <div class="contact__note" data-i18n="contact.note">Open to publishing, marketing, and collaboration inquiries.</div>
-  </div>
-</section>
+  </section>
+</main>
 
 <footer class="footer">
   <div class="container footer__inner">
-    <span data-i18n="footer.copyright">© 2026 JVGC Studio</span>
-    <span data-i18n="footer.location">Made with care · Beijing, China</span>
+    <div class="footer__brand">
+      <span class="brand-tiles brand-tiles--sm" aria-hidden="true">
+        <span class="brand-tiles__item brand-tiles__item--j"></span>
+        <span class="brand-tiles__item brand-tiles__item--v"></span>
+        <span class="brand-tiles__item brand-tiles__item--g"></span>
+        <span class="brand-tiles__item brand-tiles__item--c"></span>
+      </span>
+      <span data-i18n="footer.copyright">© 2026 JVGC Studio</span>
+    </div>
+    <ul class="footer__links" role="list">
+      <li><a href="#games" data-i18n="nav.games">Games</a></li>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <span class="footer__location" data-i18n="footer.location">Made with care · Beijing, China</span>
   </div>
 </footer>
 
